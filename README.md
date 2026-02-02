@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Quang Hoang 👋
+**Aspiring DevOps Engineer | Manchester, UK**
 
-<!--
-**VQHoangDev/VQHoangDev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 Tech Stack (Learning in Progress)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Current Focus
+- 🔭 Working through the **KodeKloud DevOps Learning Path**.
+- ☁️ Studying for the **AWS Solutions Architect Associate** certification.
+- 🏗️ Building a portfolio of automated infrastructure projects.
